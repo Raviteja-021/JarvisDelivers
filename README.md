@@ -881,7 +881,7 @@ pytest tests/api/
 
 1. **Fork the Repository**
    ```bash
-   git fork https://github.com/vighnesh-18/jarvis-delivers
+   git fork https://github.com/vighnesh-18/jarvisdelivers
    ```
 
 2. **Create Feature Branch**
@@ -941,16 +941,15 @@ This project is licensed under the ISC License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Built with ❤️ and AI by @vighnesh-18**
 
 *Jarvis Delivers - Where artificial intelligence meets appetite!* 🤖🍕✨
 
 **🔗 Links**
-- **Repository**: [GitHub](https://github.com/vighnesh-18/jarvis-delivers)
+- **Repository**: [GitHub](https://github.com/Raviteja-021/jarvisdelivers)
 - **Live Demo**: [Coming Soon]
 - **API Documentation**: [Coming Soon]
 - **Contributing Guide**: [CONTRIBUTING.md](./CONTRIBUTING.md)
-- **Issue Tracker**: [GitHub Issues](https://github.com/vighnesh-18/jarvis-delivers/issues)
+- **Issue Tracker**: [GitHub Issues](https://github.com/Raviteja-021/jarvisdelivers/issues)
 
 **📊 Project Stats**
 - **Languages**: JavaScript, Python, HTML, CSS
